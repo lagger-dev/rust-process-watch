@@ -1,0 +1,15 @@
+[package]
+name = "rust-process-watch"
+version = "0.1.0"
+edition = "2024"
+description = "A cross-platform process activity monitor"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+sysinfo = "0.33"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
